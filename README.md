@@ -82,7 +82,7 @@ Writes TCP and UDP logs to files at `/var/log/hosts/`
 Logrotate >3.19.0 is required for skipping hardlinked files
 Also make sure `zstd` is installed
 
-If using Rocky/CentOS, follow [this guide](RHEL-LOGROTATE.md) to build logrotate from source
+If using Rocky/CentOS, follow [this guide](RHEL-LOGROTATE.md) to build logrotate from source and don't forget to disable selinux as it messes with logrotate contexts
 
 ## logrotate.conf
 
